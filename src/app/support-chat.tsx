@@ -289,7 +289,7 @@ const wrapRef = useRef<ComponentRef<typeof View>>(null);
             style={[styles.sendBtn, !canSend && styles.sendDisabled]}
             onPress={onSend}
             disabled={!canSend}
-          >
+          > 
             <Ionicons name="send" size={18} color="#fff" />
           </Pressable>
         </View>

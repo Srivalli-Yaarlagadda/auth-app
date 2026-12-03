@@ -76,7 +76,7 @@ export default function SecurityScreen() {
             trackColor={{ true: colors.primary }}
           />
         </View>
-      </View>
+      </View> 
 
       <Typography style={styles.section}>Auto-lock</Typography>
       <View style={[styles.card, !enabled && { opacity: 0.5 }]}>
